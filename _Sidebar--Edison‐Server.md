@@ -1,4 +1,4 @@
-## 🫧 Edison-Server
+## Edison-Server
 
 ### 📜 문서 정리  
 - [🌲 브랜치 전략](🌲-브랜치-전략)  

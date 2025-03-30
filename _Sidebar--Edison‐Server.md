@@ -10,3 +10,7 @@
 ### ✨ API별 기능 설명  
 - [📖 아트보드 API](📖-아트보드-API)  
 - [🫧 버블 & 라벨 SYNC API](🫧-버블-&-라벨-SYNC-API)
+- [👤 로그인/로그아웃 API](👤-로그인/로그아웃-API)
+- [🫧 버블 & 라벨 SYNC API](🫧-버블-&-라벨-SYNC-API)
+- [🫧 버블 & 라벨 SYNC API](🫧-버블-&-라벨-SYNC-API)
+- [🫧 버블 & 라벨 SYNC API](🫧-버블-&-라벨-SYNC-API)

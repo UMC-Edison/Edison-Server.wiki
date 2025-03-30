@@ -7,10 +7,6 @@
 🔗 [🍬 PR 규칙](🍬-PR-규칙)  
 🔗 [💛 ERD 설계](💛-ERD-설계)
 
-<details>
-<summary>✨ API별 기능 설명</summary>
-
+### ✨ API별 기능 설명  
 🔗 [📖 아트보드 API](📖-아트보드-API)  
 🔗 [🫧 버블 & 라벨 SYNC API](🫧-버블-&-라벨-SYNC-API)
-
-</details>
